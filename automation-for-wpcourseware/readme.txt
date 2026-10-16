@@ -1,13 +1,9 @@
 === Automation for WPCourseware ===
-Contributors: reallyusefulplugins
-Donate link: https://reallyusefulplugins.com/donate
 Tags: Automation, WPCourseware, Flowmattic
 Requires at least: 6.5
-Tested up to: 7.0.2
-Stable tag: 1.3.8
+Tested up to: 7.1.3
+Stable tag: 1.3.9
 Requires PHP: 8.0
-License: GPL-2.0-or-later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 A plugin to allow you to easily add or remove users from courses
 
@@ -27,6 +23,10 @@ You need to call the required functions in Flowmattic as needed
 
 
 == Changelog ==
+= 1.3.9 16 October 2026 =
+Updated: UUPD Dependency Updated to Version 2.1 Stable
+Updated: Deploy Methodology
+
 = 1.3.8 24 July 2026 =
 Updated: UUPD Dependency Updated to Version 2.0 Stable
 
